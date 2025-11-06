@@ -1,0 +1,8 @@
+[package]
+name = "fuzz"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+autarkie = { git = "https://github.com/R9295/autarkie", version = "0.1.0", features = ["derive", "libfuzzer"] }
+serde = { version = "1.0.228", features = ["derive"] }
